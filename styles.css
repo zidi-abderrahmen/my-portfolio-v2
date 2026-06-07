@@ -61,3 +61,28 @@ body::before {
 }
 body:has(a:hover) #cur, body:has(button:hover) #cur { transform: scale(2.5); }
 body:has(a:hover) #cur-ring, body:has(button:hover) #cur-ring { transform: scale(1.5); opacity:.9; }
+
+/* Navigation */
+nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.6rem 4rem;
+    transition: background .4s, border-color .4s;
+    border-bottom: 1px solid transparent;
+}
+nav.scrolled {
+    background: rgba(7,9,13,.82);
+    backdrop-filter: blur(20px);
+    border-color: var(--border);
+}
+.nav-logo {
+    font-family: var(--ff-mono); font-size: .82rem; letter-spacing: .12em;
+    color: var(--accent);
+}
+.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links a {
+    font-family: var(--ff-mono); font-size: .78rem;
+    letter-spacing: .07em; color: var(--muted);
+    transition: color .2s;
+}
+.nav-links a:hover { color: var(--accent); }
