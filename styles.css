@@ -281,3 +281,40 @@ nav.scrolled {
 .lang-badge-level {
     font-size: .65rem; color: var(--accent); letter-spacing: .08em;
 }
+
+/* Experience section */
+.timeline { margin-top: 5rem; position: relative; }
+.timeline::before {
+    content: ''; position: absolute;
+    left: 0; top: .5rem; bottom: 0; width: 1px;
+    background: var(--border);
+}
+.exp-item { padding-left: 3rem; padding-bottom: 4.5rem; position: relative; }
+.exp-item:last-child { padding-bottom: 0; }
+.exp-dot {
+    position: absolute; left: -4.5px; top: .45rem;
+    width: 10px; height: 10px;
+    background: var(--accent); border-radius: 50%;
+}
+.exp-date {
+    font-family: var(--ff-mono); font-size: .72rem;
+    color: var(--accent); letter-spacing: .12em; margin-bottom: .75rem;
+}
+.exp-role {
+    font-family: var(--ff-display); font-size: 1.6rem;
+    font-weight: 700; letter-spacing: -.01em; margin-bottom: .25rem;
+}
+.exp-company { font-size: .88rem; color: var(--muted); margin-bottom: 1.6rem; }
+.exp-bullets { list-style: none; display: flex; flex-direction: column; gap: .8rem; }
+.exp-bullets li {
+    color: var(--muted); font-size: .93rem; line-height: 1.65;
+    padding-left: 1.4rem; position: relative;
+}
+.exp-bullets li::before {
+    content: '→'; position: absolute; left: 0; color: var(--accent);
+}
+.exp-tech { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 1.5rem; }
+.exp-tech span {
+    font-family: var(--ff-mono); font-size: .68rem;
+    padding: .2rem .6rem; border: 1px solid var(--border-a); color: var(--accent);
+}
