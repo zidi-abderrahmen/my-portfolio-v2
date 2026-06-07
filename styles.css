@@ -373,3 +373,19 @@ nav.scrolled {
 .contact-title em { font-style: italic; color: var(--accent); }
 .contact-sub { color: var(--muted); font-size: 1rem; margin-bottom: 3rem; }
 .contact-btns { display: flex; justify-content: center; flex-wrap: wrap; gap: .9rem; }
+
+/* Footer */
+footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 4rem;
+    display: flex; justify-content: space-between; align-items: center;
+}
+.footer-left {
+    font-family: var(--ff-mono); font-size: .7rem; color: var(--dim);
+}
+.footer-right { display: flex; gap: 2rem; }
+.footer-right a {
+    font-family: var(--ff-mono); font-size: .7rem;
+    color: var(--dim); transition: color .2s;
+}
+.footer-right a:hover { color: var(--accent); }
